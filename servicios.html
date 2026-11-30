@@ -44,9 +44,9 @@
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
-<link rel="stylesheet" href="asistente.css?v=al4">
+<link rel="stylesheet" href="asistente.css?v=al5">
 <link rel="stylesheet" href="cotizador.css">
-<link rel="stylesheet" href="marca.css?v=al4">
+<link rel="stylesheet" href="marca.css?v=al5">
 <!-- page CSS: inside visuals only -->
 <style>
   #drones .pair { display: grid; gap: var(--s-5); height: 100%; grid-template-rows: 1fr 1fr; grid-template-columns: minmax(0, 1fr); min-width: 0; }
@@ -167,9 +167,10 @@
               <a href="#drones">Termografía aérea<span>Paneles solares, redes eléctricas y cubiertas</span></a>
               <a href="#drones">Limpieza de paneles solares<span>Lavado con dron, sin andamios</span></a>
               <a href="#drones">Mapas y modelos 3D<span>Topografía y estudios hidrológicos</span></a>
+              <a href="#flota">Nuestra flota<span>Matrice 4, Mavic 3 Thermal, TopXGun y Air 3</span></a>
             </div>
             <div class="menu-col span-3">
-              <p class="t-label">03 · Campo y SIG</p>
+              <p class="t-label">04 · Campo y SIG</p>
               <a href="#campo">Topografía y agricultura<span>Desde $160.000 por hectárea, con cotizador</span></a>
               <a href="#campo">Riego y aspersión con drones<span>Desde $110.000 por hectárea</span></a>
               <a href="#campo">Ganadería de precisión<span>Conteo de animales y estado de potreros</span></a>
@@ -264,10 +265,37 @@
     </div>
   </section>
 
+  <section class="section tex tex--dots" id="flota" aria-labelledby="flota-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="flota-h">Nuestra flota: <strong>4 drones</strong> para cada servicio</h2>
+        <p>Equipos propios para inspección, termografía, aspersión de cultivos y video aéreo.</p>
+      </div>
+      <div class="grid grid--top" data-peek>
+        <ul class="rows flota span-6">
+          <li data-peek-to="matrice4" tabindex="0"><span class="chip chip--row rows__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M4 20V10l5 3V10l5 3V6l6 4v10"/></svg></span><span class="rows__name">DJI Matrice 4</span><p>Inspección industrial, mapas y topografía.</p>
+            <ul class="flota__specs"><li><b>49 min</b> de vuelo</li><li><b>Tele</b> 3× y 7×</li><li><b>Láser</b> 1.800 m</li></ul></li>
+          <li data-peek-to="m3ta" tabindex="0"><span class="chip chip--row rows__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0Z"/></svg></span><span class="rows__name">DJI Mavic 3 Thermal Advanced</span><p>Termografía de paneles solares, redes y cubiertas, con medición de temperatura.</p>
+            <ul class="flota__specs"><li><b>Térmica</b> 640×512</li><li><b>Zoom</b> 56×</li><li><b>45 min</b> de vuelo</li></ul></li>
+          <li data-peek-to="fp150" tabindex="0"><span class="chip chip--row rows__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 16.3c2.2 0 4-1.83 4-4.05c0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05M12.56 6.6A11 11 0 0 0 14 3.02c.5 2.5 2 4.9 4 6.5s3 3.5 3 5.5a6.98 6.98 0 0 1-11.91 4.97"/></svg></span><span class="rows__name">TopXGun FP150</span><p>Riego, fertilización y fumigación: hasta 5,4 L/min.</p>
+            <ul class="flota__specs"><li><b>Tanque</b> 15 L</li><li><b>Franja</b> 5 a 7 m</li><li><b>IP67</b></li></ul></li>
+          <li data-peek-to="air3" tabindex="0"><span class="chip chip--row rows__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.2 3.5V7.5L16 11M2 6h14v12H2z"/></svg></span><span class="rows__name">DJI Air 3</span><p>Foto y video aéreo de obras, inmobiliarias y eventos.</p>
+            <ul class="flota__specs"><li><b>2 cámaras</b> 48 MP</li><li><b>4K</b> 100 fps</li><li><b>46 min</b> de vuelo</li></ul></li>
+        </ul>
+        <div class="frame frame--photo flota__pic span-6 start-7">
+          <img class="frame__img" data-peek-for="matrice4" src="assets/img/dron-matrice4.webp" srcset="assets/img/dron-matrice4-400.webp 400w, assets/img/dron-matrice4.webp 554w" sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(100vw - 96px), 640px" width="554" height="554" alt="Dron DJI Matrice 4 en vuelo sobre un desierto al atardecer" loading="lazy" decoding="async" data-source="client" data-subject="DJI Matrice 4">
+          <img class="frame__img" data-peek-for="m3ta" src="assets/img/dron-m3ta.webp" srcset="assets/img/dron-m3ta-400.webp 400w, assets/img/dron-m3ta.webp 739w" sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(100vw - 96px), 640px" width="739" height="415" alt="Dron DJI Mavic 3 Enterprise en vuelo sobre un cultivo" loading="lazy" decoding="async" data-source="client" data-subject="DJI Mavic 3 Thermal Advanced" hidden>
+          <img class="frame__img" data-peek-for="fp150" src="assets/img/dron-fp150.webp" srcset="assets/img/dron-fp150-400.webp 400w, assets/img/dron-fp150-800.webp 800w, assets/img/dron-fp150.webp 1200w" sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(100vw - 96px), 640px" width="1200" height="797" alt="Dron agrícola TopXGun asperjando un cultivo en ladera" loading="lazy" decoding="async" data-source="client" data-subject="TopXGun FP150" hidden>
+          <img class="frame__img" data-peek-for="air3" src="assets/img/dron-air3.webp" srcset="assets/img/dron-air3-400.webp 400w, assets/img/dron-air3.webp 596w" sizes="(max-width: 639px) calc(100vw - 48px), (max-width: 1023px) calc(100vw - 96px), 640px" width="596" height="335" alt="Dron DJI Air 3 en vuelo frente a montañas nevadas" loading="lazy" decoding="async" data-source="client" data-subject="DJI Air 3" hidden>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section pricing tex tex--topo" id="campo" style="--hm: 2" aria-labelledby="campo-h">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">03 · Campo y SIG</p><h2 id="campo-h">Drones y SIG <strong>para fincas</strong></h2>
+        <p class="eyebrow">04 · Campo y SIG</p><h2 id="campo-h">Drones y SIG <strong>para fincas</strong></h2>
         <p>Elige lo que necesitas y el área de la finca: el estimado se calcula al momento y te lo enviamos por WhatsApp para confirmarlo.</p>
       </div>
       <form class="quote grid grid--top fill" id="cotizador" novalidate>
@@ -325,7 +353,7 @@
   <section class="section tex tex--circuit" id="inmobiliarias" style="--hm: 2" aria-labelledby="inmobiliarias-h">
     <div class="wrap">
         <div class="section-head">
-          <p class="eyebrow">04 · Inmobiliarias</p><h2 id="inmobiliarias-h">Marketing para <strong>inmobiliarias y loteos</strong></h2>
+          <p class="eyebrow">05 · Inmobiliarias</p><h2 id="inmobiliarias-h">Marketing para <strong>inmobiliarias y loteos</strong></h2>
           <p>El método de Estudio FBX, ahora dentro de Ultramedia: ordenamos cómo publicas, producimos cada propiedad y profesionalizamos tu marca.</p>
         </div>
         <div class="grid">
@@ -400,7 +428,7 @@
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
-<script src="asistente.js?v=al4" defer></script>
+<script src="asistente.js?v=al5" defer></script>
 <script src="cotizador.js" defer></script>
 <script src="efectos.js" defer></script>
 <script>

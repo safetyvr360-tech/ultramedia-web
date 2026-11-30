@@ -359,3 +359,17 @@ footer.closing { height: auto; }
 @media (min-width: 1024px) { footer.closing { height: 200vh; height: 200svh; min-height: 0; } }
 @media (max-width: 1023px) { footer.closing .close__media { flex: none; height: auto; aspect-ratio: 4 / 3; } }
 @media (max-width: 639px) { footer.closing:has(> .wrap > .closing__cta > .close__media) > .wrap { grid-template-rows: auto auto; } }
+
+/* flota de drones: la foto del equipo (10:7) junto a la lista; cada fila con sus datos técnicos */
+.flota__pic { --ratio: 70%; }
+.flota__pic .frame__img { object-fit: cover; }
+.rows.flota > li > .chip { grid-row: 1 / span 3; align-self: start; }
+.rows.flota > li > .flota__specs { grid-column: 2 / -1; }
+.flota__specs { list-style: none; margin: var(--s-2) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.flota__specs > li { font-family: var(--font-mono); font-size: 13px; line-height: 1.35; color: var(--muted); padding: 3px 10px; border: 1px solid var(--u-edge); border-radius: var(--u-r-sm); background: color-mix(in oklab, var(--accent) 4%, transparent); }
+.flota__specs > li > b { color: var(--ink); font-weight: 600; }
+@media (max-width: 639px) { .flota__pic { --ratio: 100%; } .rows.flota > li > p { display: none; } }
+@media (min-width: 640px) and (max-width: 1023px) { .flota__pic { --ratio: 75%; } }
+
+/* el enlace de SkyDeck sobre un fondo liso, no sobre la textura */
+#skydeck .link { background: var(--bg); box-shadow: 0 0 0 6px var(--bg); border-radius: 2px; }
